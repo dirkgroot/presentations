@@ -243,9 +243,9 @@
     levn "^0.4.1"
 
 "@fontsource/poppins@^5.2.5":
-  version "5.2.7"
-  resolved "https://registry.yarnpkg.com/@fontsource/poppins/-/poppins-5.2.7.tgz#bad145a8a625340873faff1f95b254f032e0d588"
-  integrity sha512-6uQyPmseo4FgI97WIhA4yWRlNaoLk4vSDK/PyRwdqqZb5zAEuc+Kunt8JTMcsHYUEGYBtN15SNkMajMdqUSUmg==
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/poppins/-/poppins-5.3.1.tgz#cadb422cef9c40401b13cb3284dce0a205d43c66"
+  integrity sha512-sH7ktN6Hs8VatX6SgvQCVDXk3HonZZNMPhjJT3PaY/4qhzDWKDcqydQG/550sqbjiSLrEqHTsr0EnAT+zcgq/A==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
